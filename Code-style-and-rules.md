@@ -1,6 +1,6 @@
 # Code style used in qigidoc4 project
 
-Digidoc4 is a refresh of existing [Digidoc3 client](https://github.com/open-eid/qdigidoc) and [ID-card utility](https://github.com/open-eid/qesteidutil) projects. It reuses some of the classes defined in these projects and because of that code formatting rules used in the project is based on the formatting conventions used in qt-common, qdigidoc and qesteidutil projects.
+Digidoc4 is a refresh of existing [Digidoc3 client](https://github.com/open-eid/qdigidoc) and [ID-card utility](https://github.com/open-eid/qesteidutil) projects. It reuses some of the classes defined in these projects and because of that code formatting rules used in the project are based on the formatting conventions of qt-common, qdigidoc and qesteidutil projects.
 See also convensions of other projects, e.g. [Google code style](https://google.github.io/styleguide/cppguide.html).
 
 ## Rules
