@@ -5,6 +5,6 @@ UI is mostly adjusted according to the UI mockup, except all hover and key- (mou
 
 Implemented functionality includes:
 * card info shown on top (in toolbar)
-** If multiple cards connected, the selection of the card is not implemented
+  * If multiple cards connected, the selection of the card is not implemented
 * card info shown on myEid page
 * e-mail forwarding implemented on myEid page
